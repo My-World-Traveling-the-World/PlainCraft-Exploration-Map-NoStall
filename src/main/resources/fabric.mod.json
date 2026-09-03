@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_exploration_map_nostall",
+  "version": "${version}",
+  "name": "PlainCraft Exploration Map No-Stall",
+  "description": "Prevents exploration-map creation from blocking the server thread with a 128x128 biome preview pass.",
+  "authors": ["Plain Craft"],
+  "environment": "*",
+  "mixins": ["plaincraft-exploration-map-nostall.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
